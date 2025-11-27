@@ -1,0 +1,25 @@
+{
+  "name": "itb-ecors",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "backend": "json-server --watch ./src/data/mockup.json --routes ./src/data/routes.json --port 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "keycloak-js": "^26.2.1",
+    "vite": "^7.2.2"
+  },
+  "devDependencies": {
+    "cypress": "^15.7.0",
+    "json-server": "^0.17.4",
+    "vite": "^7.2.2"
+  }
+}
